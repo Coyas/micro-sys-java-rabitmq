@@ -1,0 +1,9 @@
+# Claude documentation
+CLAUDE.md
+
+# Ebooks
+*.pdf
+*.epub
+*.mobi
+ebook/
+ebooks/

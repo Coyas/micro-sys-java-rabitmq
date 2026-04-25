@@ -24,6 +24,7 @@ dependencies {
 	// Ele é uma dependência opcional do Spring AMQP — precisa ser declarada explicitamente
 	implementation 'tools.jackson.core:jackson-databind'
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
+	testImplementation 'org.springframework.boot:spring-boot-testcontainers'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
