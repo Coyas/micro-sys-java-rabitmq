@@ -11,4 +11,4 @@ cd notification-service
 ./gradlew test --no-daemon
 cd ..
 
-echo "==> Todos os testes passaram."
+echo "==> Todos os testes passaram. "
